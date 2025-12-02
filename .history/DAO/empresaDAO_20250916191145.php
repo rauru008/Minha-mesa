@@ -1,0 +1,9 @@
+<?php 
+require_once 'UtillDAO.php';
+
+class empresaDAO{
+    public function CadastrarEmpresa($nome, $telefone, $endereco){
+        return 0;
+    }
+}
+?>

@@ -1,0 +1,45 @@
+<?php
+require_once '../DAO/empresaDAO.php';
+if(isset())
+?>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<?php include_once '_head.php' ?>
+
+<body>
+    <div id="wrapper">
+        <?php
+        include_once '_topo.php';
+        include_once '_menu.php';
+        ?>
+        <div id="page-wrapper">
+            <div id="page-inner">
+                <div class="row">
+                    <div class="col-md-12">
+                        <h2>Cadastrar uma nova Empresa</h2>
+                        <h5>Aqui você pode cadastrar todos as suas Empresas.</h5>
+                    </div>
+                </div>
+                <hr />
+                <form method="post">
+                    <div class="form-group">
+                        <label>Nome da Empresa*</label>
+                        <input value="<?= isset($empresa) ? $empresa : ''?>" class="form-control" placeholder="Digite o nome da Empresa. Exemplo: Casas Bahia." />
+                    </div>
+                    <div class="form-group">
+                        <label>Telefone*</label>
+                        <input value="<?= isset($telefone) ? $telefone : ''?>" class="form-control" placeholder="Digite o numero de telefone da empresa(Opcional)." />
+                    </div>
+                    <div class="form-group">
+                        <label>Endereço*</label>
+                        <input value="<?= isset($endereco) ? $endereco : ''?>" class="form-control" placeholder="Digite o endereço da empresa(Opcional)." />
+                    </div>
+                    <button name="btnGravar" type="submit" class="btn btn-success">Gravar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

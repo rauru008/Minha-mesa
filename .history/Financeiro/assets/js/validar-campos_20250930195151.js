@@ -1,0 +1,46 @@
+function ValidarLogin(){
+    if($("#emailUsuario").val().trim() == ''){
+        alert("Preencher o campo obrigatório E-MAIL!")
+        $("#emailUsuario").focus();
+        return false;
+    }
+    if ($("#senha").val().trim() == ''){
+        alert("Preencher o campo obrigatório SENHA!")
+        $("#senha").focus();
+        return false;
+    }
+    if ($("#senha").val().trim().length < 6 || $("#senha").val().trim().length > 8){
+        alert("A SENHA deve conter 6 e 8 caracteres!");
+        $("#senha").focus();
+        return false;
+    }
+}
+
+function ValidarCadastro(){
+    if ($("#nomeUsuario").val().trim() == ''){
+        alert("Preencer o campo obrigatório NOME!");
+        $("#nomeUsuario").focus();
+        return false;
+    }
+
+    if ($("#emailUsuario").val().trim() == ''){
+        alert("Preencer o campo obrigatório E-MAIL!");
+        $("#emailUsuario").focus();
+        return false;
+    }
+    if ($("#senha").val().trim() == ''){
+        alert("Preencer o campo obrigatório SENHA!");
+        $("#senha").focus();
+        return false;
+    }
+    if ($("#repSenha").val().trim() == ''){
+        alert("Preencer o campo obrigatório REPETIR SENHA!");
+        $("#repSenha").focus();
+        return false;
+    }
+    if ($("#senha").val().trim() == ''){
+        alert("Preencer o campo obrigatório REPETIR SENHA!");
+        $("#repSenha").focus();
+        return false;
+    }
+}
