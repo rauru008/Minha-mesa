@@ -1,13 +1,12 @@
 <?php
 require_once "../DAO/usuarioDAO.php";
 if (isset($_POST['btn'])){
-    $nome = trim($_POST['nome']);
-    $email = trim($_POST['email']);
-    $senha = trim($_POST['senha']);
-    $repSenha = trim($_POST['repSenha']);
+    $nome = $_POST['nome'];
+    $email = $_POST['email'];
+    $senha = $_POST['senha'];
+    $repSenha = $_POST['repSenha'];
 
     $objDAO = new UsuarioDAO();
-
     $ret = $objDAO->CadastrarUsuario($nome, $email, $senha, $repSenha);
 }
 ?>
@@ -38,24 +37,24 @@ if (isset($_POST['btn'])){
                         <form role="form">
                             <div class="form-group input-group">
                                 <span class="input-group-addon"><i class="fa fa-circle-o-notch"></i></span>
-                                <input type="text" name="nome" id="nomeUsuario" value="<?= isset($nome) ? $nome : ''?>" class="form-control" placeholder="Seu nome" />
+                                <input type="text" name="nome" id="nomeUsuario" class="form-control" placeholder="Seu nome" />
                             </div>
                             <div class="form-group input-group">
                                 <span class="input-group-addon">@</span>
-                                <input type="email" name="email" id="emailUsuario" value="<?= isset($email) ? $email : ''?>" class="form-control" placeholder="Seu e-mail" />
+                                <input type="email" name="email" id="emailUsuario" class="form-control" placeholder="Seu e-mail" />
                             </div>
                             <div class="form-group input-group">
-                                <span class="input-group-addon"><i class="fa fa-lock"></i></span>
-                                <input type="password" name="senha" id="senha" value="<?= isset($senha) ? $senha : ''?>" class="form-control" placeholder="Crie uma senha (Mínimo de 6 caracteres)" />
+                                <span class="input-group-addon"><i class="fa fa-lock"></i>Senha</span>
+                                <input type=""  id="senha"  class="form-control" placeholder="Crie uma senha (Mínimo de 6 caracteres)" name="senha"/>
                             </div>
                             <div class="form-group input-group">
-                                <span class="input-group-addon"><i class="fa fa-lock"></i></span>
-                                <input type="password" name="repSenha" id="repSenha" value="<?= isset($repSenha) ? $repSenha : ''?>" class="form-control" placeholder="Repita a senha criada" />
+                                <span class="input-group-addon"><i class="fa fa-lock">Repetir</i></span>
+                                <input type=""  id="repSenha" class="form-control" placeholder="Repita a senha criada" name="repSenha"/>
                             </div>
-                            <button onclick="return ValidarCadastro()" type="submit" class="btn btn-success ">Finalizar Cadastro</button>
+                            <button name="btn" type="submit" class="btn btn-success" onclick="return ValidarCadastro()">Finalizar Cadastro</button>
                             <hr />
-                            <span>Já possui cadastro?</span> <a href="index.php">Clique aqui!</a>
                         </form>
+                    <span>Já possui cadastro?</span> <a href="index.php">Clique aqui!</a>
                     </div>
                 </div>
             </div>

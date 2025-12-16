@@ -17,7 +17,7 @@ $categorias = $dao->ConsultarCategoria();
         <?php
         include_once '_topo.php';
         include_once '_menu.php';
-        ?>
+        ?> 
         <div id="page-wrapper">
             <div id="page-inner">
                 <div class="row">
